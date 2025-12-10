@@ -1,0 +1,156 @@
+/* Paleta: Preto (#000), Cinza Escuro (#333), Vermelho Sangue/Vinho (#8B0000), Cinza Claro (#eee) */
+@import url('fonts.googleapis.com');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #000;
+    color: #eee;
+    line-height: 1.6;
+    background-image: url('data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%27www.w3.org width=%27100%27 height=%27100%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%2790%27 font-size=%2790%27 opacity=%270.1%27%3E%F0%9F%92%80%3C/text%3E%3C/svg%3E');
+    background-repeat: repeat;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.logo {
+    font-family: 'Skranji', cursive;
+    font-size: 1.2rem;
+    color: #eee; /* Cor do logo ajustada para contrastar com o degradê */
+    text-shadow: 2px 2px #000;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Metal Mania', cursive;
+    color: #8B0000;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #8B0000; 
+    padding-bottom: 5px;
+}
+
+header {
+    padding: 1rem 0;
+    box-shadow: 0 4px 10px rgba(139, 0, 0, 0.5);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    /* NOVO: EFEITO DEGRADÊ VINHO E PRETO NO MENU INICIAL */
+    background: linear-gradient(to right, #000 0%, #333 50%, #8B0000 100%);
+    /* Ajuste fino da cor de fundo para navegadores antigos sem suporte a gradient */
+    background-color: #1a1a1a; 
+}
+
+/* ... (O restante do CSS permanece inalterado) ... */
+
+
+.app-screen { display: none; }
+.active-screen { display: block !important; }
+.hidden-field { display: none !important; }
+
+.main-card {
+    background: #1a1a1a;
+    padding: 20px; 
+    border-radius: 0px; 
+    box-shadow: 0 0 20px rgba(139, 0, 0, 0.7); 
+    margin-top: 20px;
+    border: 1px solid #8B0000;
+}
+
+.tattooer-selection {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.tattooer-profile {
+    text-align: center;
+    cursor: pointer;
+    padding: 15px;
+    background-color: #333;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    border: 1px solid #555;
+}
+
+.tattooer-profile:hover { 
+    background-color: #555; 
+    border-color: #8B0000;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #8B0000;
+    box-shadow: 0 0 10px rgba(139, 0, 0, 0.7);
+}
+
+.tattooer-name {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #eee;
+    font-family: 'Metal Mania', cursive;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 15px;
+    color: #8B0000;
+    font-weight: bold;
+}
+
+input, select, button, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 3px;
+    border: 1px solid #555;
+    background-color: #333;
+    color: #eee;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #8B0000;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+button:hover { background-color: #FF0000; }
+
+.secondary-btn {
+    background-color: #555;
+    margin-top: 10px;
+}
+
+.secondary-btn:hover {
+    background-color: #333;
+}
+
+@media (min-width: 601px) {
+    .tattooer-selection {
+        flex-direction: row; 
+        justify-content: space-around;
+    }
+    .logo {
+        text-align: left;
+    }
+}
